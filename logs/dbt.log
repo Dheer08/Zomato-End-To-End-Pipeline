@@ -1,0 +1,150 @@
+[0m22:16:32.818999 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c4a0210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c53fb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c53fb90>]}
+
+
+============================== 22:16:32.821623 | eba284d1-8b07-4e70-a5e7-bec2cc4f8745 ==============================
+[0m22:16:32.821623 [info ] [MainThread]: Running with dbt=1.12.8
+[0m22:16:32.821928 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'quiet': 'False', 'write_json': 'True', 'target_path': 'None', 'hints_enabled': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs', 'profiles_dir': '/Users/rakshithdheerreddykunduru/.dbt', 'version_check': 'True', 'debug': 'False', 'fail_fast': 'False', 'cache_selected_only': 'False', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt init zomato', 'printer_width': '80', 'log_format': 'default', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'empty': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None'}
+[0m22:16:32.830625 [info ] [MainThread]: Creating dbt configuration folder at /Users/rakshithdheerreddykunduru/.dbt
+[0m22:16:32.831434 [debug] [MainThread]: Starter project path: /Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/include/starter_project
+[0m22:16:32.835562 [info ] [MainThread]: Setting up your profile.
+[0m22:16:59.359644 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m22:16:59.359914 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m22:16:59.360077 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m22:18:29.798431 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m22:18:29.808279 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/cli/requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/cli/requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/cli/main.py", line 504, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/task/init.py", line 363, in run
+    self.setup_profile(profile_name)
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/task/init.py", line 265, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/task/init.py", line 182, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/task/init.py", line 166, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/task/init.py", line 132, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/click/termui.py", line 262, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/click/termui.py", line 245, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m22:18:30.040538 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 117.28088, "process_in_blocks": "0", "process_kernel_time": 0.211534, "process_mem_max_rss": "136806400", "process_out_blocks": "0", "process_user_time": 0.760074}
+[0m22:18:30.044676 [debug] [MainThread]: Command `dbt init` failed at 22:18:30.044304 after 117.29 seconds
+[0m22:18:30.046029 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102ee5290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c53ea10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c49b990>]}
+[0m22:18:30.047020 [debug] [MainThread]: Flushing usage events
+[0m22:18:30.586649 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:18:34.308821 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e06d890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e109bd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e11db10>]}
+
+
+============================== 22:18:34.311418 | 6efc506c-ea77-4d37-82ac-4adeaf7ab1bc ==============================
+[0m22:18:34.311418 [info ] [MainThread]: Running with dbt=1.12.8
+[0m22:18:34.311722 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt init zomato', 'log_cache_events': 'False', 'fail_fast': 'False', 'introspect': 'True', 'maximum_seed_size_mib': '1', 'log_format': 'default', 'log_path': 'logs', 'no_print': 'None', 'static_parser': 'True', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'write_json': 'True', 'profiles_dir': '/Users/rakshithdheerreddykunduru/.dbt', 'target_path': 'None', 'hints_enabled': 'True', 'quiet': 'False', 'warn_error': 'None', 'use_experimental_parser': 'False', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'empty': 'None', 'partial_parse': 'True', 'version_check': 'True'}
+[0m22:18:34.320563 [info ] [MainThread]: A project called zomato already exists here.
+[0m22:18:34.321846 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.05406125, "process_in_blocks": "0", "process_kernel_time": 0.126716, "process_mem_max_rss": "119767040", "process_out_blocks": "0", "process_user_time": 0.652749}
+[0m22:18:34.322086 [debug] [MainThread]: Command `dbt init` succeeded at 22:18:34.322036 after 0.05 seconds
+[0m22:18:34.322245 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104a65290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dfb4090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e06fb90>]}
+[0m22:18:34.322409 [debug] [MainThread]: Flushing usage events
+[0m22:18:34.803949 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:18:50.492034 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1089d6390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba63b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba61dd0>]}
+
+
+============================== 22:18:50.494011 | 7924dc1d-ade6-48ed-b120-08297137bf58 ==============================
+[0m22:18:50.494011 [info ] [MainThread]: Running with dbt=1.12.8
+[0m22:18:50.494324 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'maximum_seed_size_mib': '1', 'indirect_selection': 'eager', 'use_colors': 'True', 'empty': 'None', 'target_path': 'None', 'profiles_dir': '/Users/rakshithdheerreddykunduru/.dbt', 'introspect': 'True', 'debug': 'False', 'write_json': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'hints_enabled': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_cache_events': 'False', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'invocation_command': 'dbt init zomato', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'static_parser': 'True', 'version_check': 'True', 'log_path': 'logs', 'cache_selected_only': 'False'}
+[0m22:18:50.499767 [debug] [MainThread]: Starter project path: /Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/lib/python3.11/site-packages/dbt/include/starter_project
+[0m22:18:50.504321 [info ] [MainThread]: Setting up your profile.
+[0m22:18:53.690657 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m22:18:53.690974 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m22:18:53.691147 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m22:20:20.731333 [info ] [MainThread]: Profile zomato written to /Users/rakshithdheerreddykunduru/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m22:20:20.736945 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m22:20:20.738274 [info ] [MainThread]: dbt version: 1.12.8
+[0m22:20:20.738663 [info ] [MainThread]: python version: 3.11.18
+[0m22:20:20.738933 [info ] [MainThread]: python path: /Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/.venv/bin/python3
+[0m22:20:20.739224 [info ] [MainThread]: os info: macOS-27.2.1-arm64-arm-64bit
+[0m22:20:20.780930 [info ] [MainThread]: Using profiles dir at /Users/rakshithdheerreddykunduru/.dbt
+[0m22:20:20.781171 [info ] [MainThread]: Using profiles.yml file at /Users/rakshithdheerreddykunduru/.dbt/profiles.yml
+[0m22:20:20.781327 [info ] [MainThread]: Using dbt_project.yml file at /Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/zomato/dbt_project.yml
+[0m22:20:20.781834 [info ] [MainThread]: adapter type: snowflake
+[0m22:20:20.781989 [info ] [MainThread]: adapter version: 1.12.6
+[0m22:20:20.831097 [info ] [MainThread]: Configuration:
+[0m22:20:20.831311 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:20:20.831444 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:20:20.831567 [info ] [MainThread]: Required dependencies:
+[0m22:20:20.831741 [debug] [MainThread]: Executing "git --help"
+[0m22:20:20.851599 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:20:20.852006 [debug] [MainThread]: STDERR: "b''"
+[0m22:20:20.852188 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:20:20.852336 [info ] [MainThread]: Connection:
+[0m22:20:20.852511 [info ] [MainThread]:   account: MYGWRPN-OI62021
+[0m22:20:20.852622 [info ] [MainThread]:   user: RAKSHITHDHEERREDDY08@GMAIL.COM
+[0m22:20:20.852726 [info ] [MainThread]:   database: ZOMATO
+[0m22:20:20.852828 [info ] [MainThread]:   warehouse: ZOMATO_WH
+[0m22:20:20.852929 [info ] [MainThread]:   role: DBT_ROLE
+[0m22:20:20.853032 [info ] [MainThread]:   schema: STAGING
+[0m22:20:20.853136 [info ] [MainThread]:   authenticator: None
+[0m22:20:20.853236 [info ] [MainThread]:   oauth_client_id: None
+[0m22:20:20.853334 [info ] [MainThread]:   query_tag: None
+[0m22:20:20.853440 [info ] [MainThread]:   client_session_keep_alive: False
+[0m22:20:20.853542 [info ] [MainThread]:   host: None
+[0m22:20:20.853639 [info ] [MainThread]:   port: None
+[0m22:20:20.853734 [info ] [MainThread]:   proxy_host: None
+[0m22:20:20.853836 [info ] [MainThread]:   proxy_port: None
+[0m22:20:20.853932 [info ] [MainThread]:   protocol: None
+[0m22:20:20.854033 [info ] [MainThread]:   connect_retries: 1
+[0m22:20:20.854127 [info ] [MainThread]:   connect_timeout: None
+[0m22:20:20.854224 [info ] [MainThread]:   retry_on_database_errors: False
+[0m22:20:20.854323 [info ] [MainThread]:   retry_all: False
+[0m22:20:20.854417 [info ] [MainThread]:   insecure_mode: False
+[0m22:20:20.854511 [info ] [MainThread]:   revocation_check_mode: None
+[0m22:20:20.854607 [info ] [MainThread]:   reuse_connections: True
+[0m22:20:20.854699 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m22:20:20.854795 [info ] [MainThread]:   workload_identity_provider: None
+[0m22:20:20.854891 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m22:20:20.854987 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m22:20:20.855325 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m22:20:21.033091 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m22:20:21.036308 [debug] [MainThread]: Using snowflake connection "debug"
+[0m22:20:21.039411 [debug] [MainThread]: On debug: select 1 as id
+[0m22:20:21.039537 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:20:22.022042 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.982 seconds
+[0m22:20:22.025221 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m22:20:22.025778 [info ] [MainThread]: [32mAll checks passed![0m
+[0m22:20:22.026490 [info ] [MainThread]: Your new dbt project "zomato" was created!
+Initialized new project in /Users/rakshithdheerreddykunduru/Github/Zomato-pipeline/zomato/zomato
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:20:22.031041 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 91.5794, "process_in_blocks": "0", "process_kernel_time": 0.248022, "process_mem_max_rss": "143802368", "process_out_blocks": "0", "process_user_time": 0.957424}
+[0m22:20:22.032429 [debug] [MainThread]: Command `dbt init` succeeded at 22:20:22.032242 after 91.58 seconds
+[0m22:20:22.032854 [debug] [MainThread]: Connection 'debug' was left open.
+[0m22:20:22.033180 [debug] [MainThread]: On debug: Close
+[0m22:20:22.093894 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1023e1290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c4cbb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba62a90>]}
+[0m22:20:22.095229 [debug] [MainThread]: Flushing usage events
+[0m22:20:22.611771 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,20 @@
+zomato:
+  outputs:
+    dev:
+      account: MYGWRPN-OI62021
+      database: ZOMATO
+      password: Rakshith@12345
+      role: DBT_ROLE
+      schema: STAGING
+      threads: 8
+      type: snowflake
+      user: RAKSHITHDHEERREDDY08@GMAIL.COM
+      warehouse: ZOMATO_WH
+  target: dev
+
+
+
+
+
+
+
